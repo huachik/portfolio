@@ -14,4 +14,5 @@
 3. Запустите локальный сервер (например, Live Server в VS Code или `npx serve .` / `python -m http.server`).
 
 ## Скриншот
-> Добавьте скриншот главной страницы, например `assets/ui/screenshot.png`, и укажите ссылку сюда.
+> <img width="1890" height="1002" alt="image" src="https://github.com/user-attachments/assets/b70c0f8f-dfc0-4b05-bc15-9b5550d608b9" />
+
