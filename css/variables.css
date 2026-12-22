@@ -7,4 +7,19 @@
   --muted: #5d5560;
   --accent: #9c6578;
   --border: rgba(33, 30, 36, 0.12);
+  --header-bg: rgba(255, 255, 255, 0.9);
+  --hero-fade: #faf2f4;
+}
+
+html[data-theme="dark"] {
+  --bg: #141218;
+  --bg-soft: #1e1a24;
+  --surface: #1f1b26;
+  --dark: #0d0b10;
+  --ink: #f3edf1;
+  --muted: #b8aebc;
+  --accent: #d496ab;
+  --border: rgba(243, 237, 241, 0.14);
+  --header-bg: rgba(31, 27, 38, 0.9);
+  --hero-fade: #141218;
 }
