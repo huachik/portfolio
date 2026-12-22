@@ -15,12 +15,15 @@ h1, h2, h3 {
   z-index: 999;
   top: 20px;
   right: 24px;
-  background: rgba(255, 255, 255, 0.9);
+  background: var(--header-bg);
   backdrop-filter: blur(12px);
   border: 1px solid var(--border);
   padding: 10px 22px;
   border-radius: 999px;
   box-shadow: 0 10px 28px rgba(0, 0, 0, 0.14);
+  display: flex;
+  align-items: center;
+  gap: 14px;
 }
 
 .header nav {
@@ -37,6 +40,23 @@ h1, h2, h3 {
 }
 
 .header nav a:hover {
+  color: var(--accent);
+}
+
+.theme-toggle {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 6px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.theme-toggle:hover {
+  border-color: var(--accent);
   color: var(--accent);
 }
 
@@ -68,7 +88,7 @@ h1, h2, h3 {
     180deg,
     rgba(19, 17, 23, 0.25) 0%,
     rgba(19, 17, 23, 0.15) 60%,
-    #faf2f4 100%
+    var(--hero-fade) 100%
   );
 }
 
@@ -539,6 +559,12 @@ h1, h2, h3 {
   color: var(--accent);
 }
 
+.repo-meta {
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
 .contact-banner-bleed {
   width: 100%;
   line-height: 0;
@@ -620,6 +646,7 @@ footer {
     top: 14px;
     right: 16px;
     padding: 8px 16px;
+    gap: 10px;
   }
 
   .header nav {
