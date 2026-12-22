@@ -4,8 +4,8 @@
 
 ## Стек
 - HTML5 (семантическая разметка, доступность / a11y)
-- CSS3 (разделение на `reset.css`, `variables.css`, `fonts.css`, `styles.css`, адаптив)
-- Vanilla JavaScript (`'use strict'`, карусели, вкладки услуг, модальное окно архива)
+- CSS3 (разделение на `reset.css`, `variables.css`, `fonts.css`, `styles.css`, адаптив, тёмная/светлая тема)
+- Vanilla JavaScript (`'use strict'`, карусели, вкладки услуг, модальное окно архива, `localStorage`, `fetch` к GitHub API с `try/catch`)
 - GSAP 3 + ScrollTrigger (анимации появления и параллакс с учётом `prefers-reduced-motion`)
 
 ## Как запустить локально
